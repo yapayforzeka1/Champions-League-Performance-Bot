@@ -2335,8 +2335,8 @@
       }
     },
     "delivery": {
-      "weekly": "PENDING",
-      "season": "PENDING"
+      "weekly": "UNCERTAIN",
+      "season": "UNCERTAIN"
     },
     "prepared_run_key": "48582402139-1"
   }
