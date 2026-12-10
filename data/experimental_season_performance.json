@@ -5,21 +5,22 @@
   "finalized_matchdays": [
     "3",
     "4",
-    "5"
+    "5",
+    "6"
   ],
   "methods": {
     "al_score_average_v1": {
       "method": "al_score_average_v1",
       "label": "AL Skor Ortalaması",
       "version": 1,
-      "opportunities": 48,
+      "opportunities": 64,
       "valid_predictions": 31,
-      "missing_predictions": 17,
+      "missing_predictions": 33,
       "outcome": 17,
       "exact": 2,
       "points": 78,
       "avg": 2.52,
-      "coverage_pct": 64.6,
+      "coverage_pct": 48.4,
       "outcome_pct": 54.8,
       "exact_pct": 6.5,
       "point_efficiency_pct": 31.5,
@@ -30,7 +31,8 @@
         "0": 14
       },
       "failure_reasons": {
-        "SOURCE_VOTES_HASH_MISMATCH": 17
+        "SOURCE_VOTES_HASH_MISMATCH": 19,
+        "NOT_IN_PREKICKOFF_SNAPSHOT": 14
       },
       "models_used_counts": {
         "4": 20,
@@ -441,14 +443,14 @@
       "method": "al_most_frequent_score_v1",
       "label": "En Sık AL Skoru",
       "version": 1,
-      "opportunities": 48,
+      "opportunities": 64,
       "valid_predictions": 24,
-      "missing_predictions": 24,
+      "missing_predictions": 40,
       "outcome": 15,
       "exact": 2,
       "points": 72,
       "avg": 3.0,
-      "coverage_pct": 50.0,
+      "coverage_pct": 37.5,
       "outcome_pct": 62.5,
       "exact_pct": 8.3,
       "point_efficiency_pct": 37.5,
@@ -459,9 +461,10 @@
         "0": 9
       },
       "failure_reasons": {
-        "TIED_TOP_SCORES": 5,
+        "TIED_TOP_SCORES": 8,
         "NO_REPEATED_SCORE": 2,
-        "SOURCE_VOTES_HASH_MISMATCH": 17
+        "SOURCE_VOTES_HASH_MISMATCH": 19,
+        "NOT_IN_PREKICKOFF_SNAPSHOT": 11
       },
       "models_used_counts": {
         "4": 16,

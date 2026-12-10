@@ -1612,5 +1612,111 @@
         }
       }
     }
+  },
+  "6": {
+    "season": "2026/27",
+    "matchday": 6,
+    "status": "FINAL",
+    "scoring_rule": "kicktipp:8-6-4-0:REGULAR_90:v1",
+    "schema_version": 1,
+    "scope": "PROSPECTIVE_ONLY",
+    "total_fixtures": 18,
+    "policy_excluded": 2,
+    "excluded_match_ids": [
+      "575421",
+      "575317"
+    ],
+    "opportunities": 16,
+    "methods": {
+      "al_score_average_v1": {
+        "method": "al_score_average_v1",
+        "label": "AL Skor Ortalaması",
+        "version": 1,
+        "opportunities": 16,
+        "valid_predictions": 0,
+        "missing_predictions": 16,
+        "outcome": 0,
+        "exact": 0,
+        "points": 0,
+        "avg": 0,
+        "coverage_pct": 0.0,
+        "outcome_pct": 0,
+        "exact_pct": 0,
+        "point_efficiency_pct": 0,
+        "point_distribution": {
+          "8": 0,
+          "6": 0,
+          "4": 0,
+          "0": 0
+        },
+        "failure_reasons": {
+          "SOURCE_VOTES_HASH_MISMATCH": 2,
+          "NOT_IN_PREKICKOFF_SNAPSHOT": 14
+        },
+        "models_used_counts": {},
+        "used_ai_sum": 0,
+        "avg_valid_ai_count": 0,
+        "provenance": {},
+        "head_to_head": {
+          "En Sık AL Skoru": {
+            "common_matches": 0,
+            "experimental_points": 0,
+            "comparison_points": 0,
+            "experimental_better": 0,
+            "equal": 0,
+            "comparison_better": 0,
+            "experimental_outcome": 0,
+            "comparison_outcome": 0
+          }
+        },
+        "valid_match_ids": [],
+        "match_evaluations": {}
+      },
+      "al_most_frequent_score_v1": {
+        "method": "al_most_frequent_score_v1",
+        "label": "En Sık AL Skoru",
+        "version": 1,
+        "opportunities": 16,
+        "valid_predictions": 0,
+        "missing_predictions": 16,
+        "outcome": 0,
+        "exact": 0,
+        "points": 0,
+        "avg": 0,
+        "coverage_pct": 0.0,
+        "outcome_pct": 0,
+        "exact_pct": 0,
+        "point_efficiency_pct": 0,
+        "point_distribution": {
+          "8": 0,
+          "6": 0,
+          "4": 0,
+          "0": 0
+        },
+        "failure_reasons": {
+          "SOURCE_VOTES_HASH_MISMATCH": 2,
+          "NOT_IN_PREKICKOFF_SNAPSHOT": 11,
+          "TIED_TOP_SCORES": 3
+        },
+        "models_used_counts": {},
+        "used_ai_sum": 0,
+        "avg_valid_ai_count": 0,
+        "provenance": {},
+        "head_to_head": {
+          "AL Skor Ortalaması": {
+            "common_matches": 0,
+            "experimental_points": 0,
+            "comparison_points": 0,
+            "experimental_better": 0,
+            "equal": 0,
+            "comparison_better": 0,
+            "experimental_outcome": 0,
+            "comparison_outcome": 0
+          }
+        },
+        "valid_match_ids": [],
+        "match_evaluations": {}
+      }
+    }
   }
 }

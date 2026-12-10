@@ -6,8 +6,8 @@ Kicktipp 8/6/4/0 · Maç sonuçları: doğrulanmış 90 dakika.
 
 | Yöntem | Maç fırsatı | Geçerli tahmin | Kapsam | Doğru 1-X-2 | Tam skor | Puan | Ort. puan |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| AL Skor Ortalaması v1 | 48 | 31 | %64.6 | 17 (%54.8) | 2 | 78 | 2.52 |
-| En Sık AL Skoru v1 | 48 | 24 | %50.0 | 15 (%62.5) | 2 | 72 | 3.0 |
+| AL Skor Ortalaması v1 | 64 | 31 | %48.4 | 17 (%54.8) | 2 | 78 | 2.52 |
+| En Sık AL Skoru v1 | 64 | 24 | %37.5 | 15 (%62.5) | 2 | 72 | 3.0 |
 
 ## Aynı maçlar üzerinden karşılaştırma
 
@@ -26,7 +26,7 @@ Puanlar yalnızca her iki yöntemin de geçerli tahmininin bulunduğu ortak maç
 | Groq Qwen 3.8 27B | 31 | 78 | 88 | 0 / 28 / 3 |
 | Ortak karar | 27 | 70 | 74 | 0 / 26 / 1 |
 
-**Tahmin yok / doğrulanamadı:** SOURCE_VOTES_HASH_MISMATCH=17
+**Tahmin yok / doğrulanamadı:** NOT_IN_PREKICKOFF_SNAPSHOT=14, SOURCE_VOTES_HASH_MISMATCH=19
 
 ### En Sık AL Skoru v1
 
@@ -41,6 +41,6 @@ Puanlar yalnızca her iki yöntemin de geçerli tahmininin bulunduğu ortak maç
 | Groq Qwen 3.8 27B | 24 | 72 | 60 | 3 / 21 / 0 |
 | Ortak karar | 22 | 64 | 58 | 2 / 20 / 0 |
 
-**Tahmin yok / doğrulanamadı:** NO_REPEATED_SCORE=2, SOURCE_VOTES_HASH_MISMATCH=17, TIED_TOP_SCORES=5
+**Tahmin yok / doğrulanamadı:** NOT_IN_PREKICKOFF_SNAPSHOT=11, NO_REPEATED_SCORE=2, SOURCE_VOTES_HASH_MISMATCH=19, TIED_TOP_SCORES=8
 
 Bu gözlemler küçük örneklemde başarı üstünlüğü kanıtlamaz. BACKTEST ve doğrulanamayan kaynak kayıtları başarı puanına dahil edilmemiştir.
