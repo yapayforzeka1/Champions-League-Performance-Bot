@@ -2781,5 +2781,603 @@
         }
       }
     ]
+  },
+  "6": {
+    "season": "2026/27",
+    "matchday": 6,
+    "status": "FINAL",
+    "scoring_rule": "kicktipp:8-6-4-0:REGULAR_90:v1",
+    "schema_version": 1,
+    "source": "NATIVE_PREDICTION_ARCHIVE",
+    "matches": [
+      {
+        "match_id": "575413",
+        "home": "Villarreal CF",
+        "away": "Sabah FK",
+        "utcDate": "2026-12-08T17:45:00Z",
+        "actual": {
+          "home": 4,
+          "away": 2
+        },
+        "models": {
+          "Gemini 3.5 Flash-Lite": {
+            "score": "3-1",
+            "points": 6
+          },
+          "Groq Qwen 3.8 27B": {
+            "score": "2-1",
+            "points": 4
+          },
+          "Cohere Command A+": {
+            "score": "2-0",
+            "points": 6
+          },
+          "Groq GPT-OSS 120B": {
+            "score": "2-0",
+            "points": 6
+          },
+          "Cloudflare Clef-omni": {
+            "score": "4-1",
+            "points": 4
+          }
+        },
+        "consensus": {
+          "outcome": "HOME",
+          "score": null,
+          "points": 4
+        }
+      },
+      {
+        "match_id": "575414",
+        "home": "Viking FK",
+        "away": "Feyenoord Rotterdam",
+        "utcDate": "2026-12-08T17:45:00Z",
+        "actual": {
+          "home": 3,
+          "away": 2
+        },
+        "models": {
+          "Gemini 3.5 Flash-Lite": {
+            "score": "2-1",
+            "points": 6
+          },
+          "Groq Qwen 3.8 27B": {
+            "score": "1-2",
+            "points": 0
+          },
+          "Cohere Command A+": {
+            "score": "2-1",
+            "points": 6
+          },
+          "Groq GPT-OSS 120B": {
+            "score": "1-0",
+            "points": 6
+          },
+          "Cloudflare Clef-omni": {
+            "score": "1-1",
+            "points": 0
+          }
+        },
+        "consensus": {
+          "outcome": "HOME",
+          "score": null,
+          "points": 4
+        }
+      },
+      {
+        "match_id": "575415",
+        "home": "FC Barcelona",
+        "away": "Manchester City FC",
+        "utcDate": "2026-12-08T20:00:00Z",
+        "actual": {
+          "home": 2,
+          "away": 1
+        },
+        "models": {
+          "Gemini 3.5 Flash-Lite": {
+            "score": "2-1",
+            "points": 8
+          },
+          "Groq Qwen 3.8 27B": {
+            "score": "3-1",
+            "points": 4
+          },
+          "Cohere Command A+": {
+            "score": "2-1",
+            "points": 8
+          },
+          "Groq GPT-OSS 120B": {
+            "score": "3-1",
+            "points": 4
+          },
+          "Cloudflare Clef-omni": {
+            "score": "3-1",
+            "points": 4
+          }
+        },
+        "consensus": {
+          "outcome": "HOME",
+          "score": "3-1",
+          "points": 4
+        }
+      },
+      {
+        "match_id": "575416",
+        "home": "Aston Villa FC",
+        "away": "Paris Saint-Germain FC",
+        "utcDate": "2026-12-08T20:00:00Z",
+        "actual": {
+          "home": 1,
+          "away": 1
+        },
+        "models": {
+          "Gemini 3.5 Flash-Lite": {
+            "score": "1-2",
+            "points": 0
+          },
+          "Groq Qwen 3.8 27B": {
+            "score": "1-2",
+            "points": 0
+          },
+          "Cohere Command A+": {
+            "score": "1-2",
+            "points": 0
+          },
+          "Groq GPT-OSS 120B": {
+            "score": "1-2",
+            "points": 0
+          },
+          "Cloudflare Clef-omni": {
+            "score": "0-2",
+            "points": 0
+          }
+        },
+        "consensus": {
+          "outcome": "AWAY",
+          "score": "1-2",
+          "points": 0
+        }
+      },
+      {
+        "match_id": "575417",
+        "home": "FC Bayern München",
+        "away": "SK Slavia Praha",
+        "utcDate": "2026-12-08T20:00:00Z",
+        "actual": {
+          "home": 3,
+          "away": 5
+        },
+        "models": {
+          "Gemini 3.5 Flash-Lite": {
+            "score": "2-0",
+            "points": 0
+          },
+          "Groq Qwen 3.8 27B": {
+            "score": "2-1",
+            "points": 0
+          },
+          "Cohere Command A+": {
+            "score": "2-1",
+            "points": 0
+          },
+          "Groq GPT-OSS 120B": {
+            "score": "2-0",
+            "points": 0
+          },
+          "Cloudflare Clef-omni": {
+            "score": "3-1",
+            "points": 0
+          }
+        },
+        "consensus": {
+          "outcome": "HOME",
+          "score": null,
+          "points": 0
+        }
+      },
+      {
+        "match_id": "575418",
+        "home": "SSC Napoli",
+        "away": "Club Brugge KV",
+        "utcDate": "2026-12-08T20:00:00Z",
+        "actual": {
+          "home": 2,
+          "away": 1
+        },
+        "models": {
+          "Gemini 3.5 Flash-Lite": {
+            "score": "2-1",
+            "points": 8
+          },
+          "Groq Qwen 3.8 27B": {
+            "score": "1-2",
+            "points": 0
+          },
+          "Cohere Command A+": {
+            "score": "1-2",
+            "points": 0
+          },
+          "Groq GPT-OSS 120B": {
+            "score": "1-2",
+            "points": 0
+          },
+          "Cloudflare Clef-omni": {
+            "score": "1-1",
+            "points": 0
+          }
+        },
+        "consensus": {
+          "outcome": "AWAY",
+          "score": "1-2",
+          "points": 0
+        }
+      },
+      {
+        "match_id": "575419",
+        "home": "AS Roma",
+        "away": "Sporting Clube de Portugal",
+        "utcDate": "2026-12-08T20:00:00Z",
+        "actual": {
+          "home": 0,
+          "away": 0
+        },
+        "models": {
+          "Gemini 3.5 Flash-Lite": {
+            "score": "2-1",
+            "points": 0
+          },
+          "Groq Qwen 3.8 27B": {
+            "score": "2-1",
+            "points": 0
+          },
+          "Cohere Command A+": {
+            "score": "2-1",
+            "points": 0
+          },
+          "Groq GPT-OSS 120B": {
+            "score": "2-0",
+            "points": 0
+          },
+          "Cloudflare Clef-omni": {
+            "score": "3-1",
+            "points": 0
+          }
+        },
+        "consensus": {
+          "outcome": "HOME",
+          "score": "2-1",
+          "points": 0
+        }
+      },
+      {
+        "match_id": "575420",
+        "home": "Manchester United FC",
+        "away": "RB Leipzig",
+        "utcDate": "2026-12-08T20:00:00Z",
+        "actual": {
+          "home": 1,
+          "away": 1
+        },
+        "models": {
+          "Gemini 3.5 Flash-Lite": {
+            "score": "1-2",
+            "points": 0
+          },
+          "Groq Qwen 3.8 27B": {
+            "score": "1-3",
+            "points": 0
+          },
+          "Cohere Command A+": {
+            "score": "1-2",
+            "points": 0
+          },
+          "Groq GPT-OSS 120B": {
+            "score": "1-2",
+            "points": 0
+          },
+          "Cloudflare Clef-omni": {
+            "score": "0-2",
+            "points": 0
+          }
+        },
+        "consensus": {
+          "outcome": "AWAY",
+          "score": "1-2",
+          "points": 0
+        }
+      },
+      {
+        "match_id": "575422",
+        "home": "Real Betis Balompié",
+        "away": "Como 1907",
+        "utcDate": "2026-12-09T17:45:00Z",
+        "actual": {
+          "home": 0,
+          "away": 0
+        },
+        "models": {
+          "Gemini 3.5 Flash-Lite": {
+            "score": "2-1",
+            "points": 0
+          },
+          "Groq Qwen 3.8 27B": {
+            "score": "2-1",
+            "points": 0
+          },
+          "Cohere Command A+": {
+            "score": "2-0",
+            "points": 0
+          },
+          "Groq GPT-OSS 120B": {
+            "score": "1-1",
+            "points": 6
+          },
+          "Cloudflare Clef-omni": {
+            "score": "1-1",
+            "points": 6
+          }
+        },
+        "consensus": {
+          "outcome": "HOME",
+          "score": null,
+          "points": 0
+        }
+      },
+      {
+        "match_id": "575423",
+        "home": "ŠK Slovan Bratislava",
+        "away": "FK Shakhtar Donetsk",
+        "utcDate": "2026-12-09T17:45:00Z",
+        "actual": {
+          "home": 0,
+          "away": 3
+        },
+        "models": {
+          "Gemini 3.5 Flash-Lite": {
+            "score": "0-1",
+            "points": 4
+          },
+          "Groq Qwen 3.8 27B": {
+            "score": "0-1",
+            "points": 4
+          },
+          "Cohere Command A+": {
+            "score": "0-1",
+            "points": 4
+          },
+          "Groq GPT-OSS 120B": {
+            "score": "0-1",
+            "points": 4
+          },
+          "Cloudflare Clef-omni": {
+            "score": "0-2",
+            "points": 4
+          }
+        },
+        "consensus": {
+          "outcome": "AWAY",
+          "score": "0-1",
+          "points": 4
+        }
+      },
+      {
+        "match_id": "575280",
+        "home": "Arsenal FC",
+        "away": "Real Madrid CF",
+        "utcDate": "2026-12-09T20:00:00Z",
+        "actual": {
+          "home": 2,
+          "away": 4
+        },
+        "models": {
+          "Gemini 3.5 Flash-Lite": {
+            "score": "1-2",
+            "points": 4
+          },
+          "Groq Qwen 3.8 27B": {
+            "score": "1-2",
+            "points": 4
+          },
+          "Cohere Command A+": {
+            "score": "2-2",
+            "points": 0
+          },
+          "Groq GPT-OSS 120B": {
+            "score": "0-2",
+            "points": 6
+          },
+          "Cloudflare Clef-omni": {
+            "score": "1-3",
+            "points": 6
+          }
+        },
+        "consensus": {
+          "outcome": "AWAY",
+          "score": null,
+          "points": 4
+        }
+      },
+      {
+        "match_id": "575286",
+        "home": "Borussia Dortmund",
+        "away": "FC Internazionale Milano",
+        "utcDate": "2026-12-09T20:00:00Z",
+        "actual": {
+          "home": 2,
+          "away": 1
+        },
+        "models": {
+          "Gemini 3.5 Flash-Lite": {
+            "score": "1-2",
+            "points": 0
+          },
+          "Groq Qwen 3.8 27B": {
+            "score": "1-2",
+            "points": 0
+          },
+          "Cohere Command A+": {
+            "score": "2-3",
+            "points": 0
+          },
+          "Groq GPT-OSS 120B": {
+            "score": "2-2",
+            "points": 0
+          },
+          "Cloudflare Clef-omni": {
+            "score": "1-3",
+            "points": 0
+          }
+        },
+        "consensus": {
+          "outcome": "AWAY",
+          "score": null,
+          "points": 0
+        }
+      },
+      {
+        "match_id": "575290",
+        "home": "PSV",
+        "away": "Club Atlético de Madrid",
+        "utcDate": "2026-12-09T20:00:00Z",
+        "actual": {
+          "home": 1,
+          "away": 1
+        },
+        "models": {
+          "Gemini 3.5 Flash-Lite": {
+            "score": "1-2",
+            "points": 0
+          },
+          "Groq Qwen 3.8 27B": {
+            "score": "1-2",
+            "points": 0
+          },
+          "Cohere Command A+": {
+            "score": "2-1",
+            "points": 0
+          },
+          "Groq GPT-OSS 120B": {
+            "score": "2-2",
+            "points": 6
+          },
+          "Cloudflare Clef-omni": {
+            "score": "1-1",
+            "points": 8
+          }
+        },
+        "consensus": null
+      },
+      {
+        "match_id": "575295",
+        "home": "Liverpool FC",
+        "away": "FC Porto",
+        "utcDate": "2026-12-09T20:00:00Z",
+        "actual": {
+          "home": 1,
+          "away": 2
+        },
+        "models": {
+          "Gemini 3.5 Flash-Lite": {
+            "score": "2-1",
+            "points": 0
+          },
+          "Groq Qwen 3.8 27B": {
+            "score": "2-1",
+            "points": 0
+          },
+          "Cohere Command A+": {
+            "score": "2-1",
+            "points": 0
+          },
+          "Groq GPT-OSS 120B": {
+            "score": "2-1",
+            "points": 0
+          },
+          "Cloudflare Clef-omni": {
+            "score": "1-1",
+            "points": 0
+          }
+        },
+        "consensus": {
+          "outcome": "HOME",
+          "score": "2-1",
+          "points": 0
+        }
+      },
+      {
+        "match_id": "575315",
+        "home": "Racing Club de Lens",
+        "away": "FK Bodø/Glimt",
+        "utcDate": "2026-12-09T20:00:00Z",
+        "actual": {
+          "home": 4,
+          "away": 0
+        },
+        "models": {
+          "Gemini 3.5 Flash-Lite": {
+            "score": "1-2",
+            "points": 0
+          },
+          "Groq Qwen 3.8 27B": {
+            "score": "1-2",
+            "points": 0
+          },
+          "Cohere Command A+": {
+            "score": "1-1",
+            "points": 0
+          },
+          "Groq GPT-OSS 120B": {
+            "score": "0-0",
+            "points": 0
+          },
+          "Cloudflare Clef-omni": {
+            "score": "0-0",
+            "points": 0
+          }
+        },
+        "consensus": {
+          "outcome": "DRAW",
+          "score": null,
+          "points": 0
+        }
+      },
+      {
+        "match_id": "575322",
+        "home": "VfB Stuttgart",
+        "away": "Lille OSC",
+        "utcDate": "2026-12-09T20:00:00Z",
+        "actual": {
+          "home": 0,
+          "away": 1
+        },
+        "models": {
+          "Gemini 3.5 Flash-Lite": {
+            "score": "2-1",
+            "points": 0
+          },
+          "Groq Qwen 3.8 27B": {
+            "score": "1-1",
+            "points": 0
+          },
+          "Cohere Command A+": {
+            "score": "2-1",
+            "points": 0
+          },
+          "Groq GPT-OSS 120B": {
+            "score": "1-1",
+            "points": 0
+          },
+          "Cloudflare Clef-omni": {
+            "score": "1-1",
+            "points": 0
+          }
+        },
+        "consensus": {
+          "outcome": "DRAW",
+          "score": "1-1",
+          "points": 0
+        }
+      }
+    ]
   }
 }
