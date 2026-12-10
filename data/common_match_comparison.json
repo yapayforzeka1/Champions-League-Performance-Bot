@@ -1794,5 +1794,383 @@
         }
       }
     }
+  },
+  "6": {
+    "season": "2026/27",
+    "matchday": 6,
+    "status": "FINAL",
+    "scoring_rule": "kicktipp:8-6-4-0:REGULAR_90:v1",
+    "schema_version": 1,
+    "rows": [
+      {
+        "match_id": "575413",
+        "consensus": 4,
+        "consensus_has_score": false,
+        "models": {
+          "Gemini 3.6 Flash": null,
+          "Gemini 3.5 Flash-Lite": 6,
+          "Mistral Small Latest": null,
+          "Groq Qwen 3.6 27B": null,
+          "Groq Qwen 3.8 27B": 4,
+          "Cloudflare Clef-omni": 4,
+          "Cohere Command A+": 6,
+          "Groq GPT-OSS 120B": 6
+        }
+      },
+      {
+        "match_id": "575414",
+        "consensus": 4,
+        "consensus_has_score": false,
+        "models": {
+          "Gemini 3.6 Flash": null,
+          "Gemini 3.5 Flash-Lite": 6,
+          "Mistral Small Latest": null,
+          "Groq Qwen 3.6 27B": null,
+          "Groq Qwen 3.8 27B": 0,
+          "Cloudflare Clef-omni": 0,
+          "Cohere Command A+": 6,
+          "Groq GPT-OSS 120B": 6
+        }
+      },
+      {
+        "match_id": "575415",
+        "consensus": 4,
+        "consensus_has_score": true,
+        "models": {
+          "Gemini 3.6 Flash": null,
+          "Gemini 3.5 Flash-Lite": 8,
+          "Mistral Small Latest": null,
+          "Groq Qwen 3.6 27B": null,
+          "Groq Qwen 3.8 27B": 4,
+          "Cloudflare Clef-omni": 4,
+          "Cohere Command A+": 8,
+          "Groq GPT-OSS 120B": 4
+        }
+      },
+      {
+        "match_id": "575416",
+        "consensus": 0,
+        "consensus_has_score": true,
+        "models": {
+          "Gemini 3.6 Flash": null,
+          "Gemini 3.5 Flash-Lite": 0,
+          "Mistral Small Latest": null,
+          "Groq Qwen 3.6 27B": null,
+          "Groq Qwen 3.8 27B": 0,
+          "Cloudflare Clef-omni": 0,
+          "Cohere Command A+": 0,
+          "Groq GPT-OSS 120B": 0
+        }
+      },
+      {
+        "match_id": "575417",
+        "consensus": 0,
+        "consensus_has_score": false,
+        "models": {
+          "Gemini 3.6 Flash": null,
+          "Gemini 3.5 Flash-Lite": 0,
+          "Mistral Small Latest": null,
+          "Groq Qwen 3.6 27B": null,
+          "Groq Qwen 3.8 27B": 0,
+          "Cloudflare Clef-omni": 0,
+          "Cohere Command A+": 0,
+          "Groq GPT-OSS 120B": 0
+        }
+      },
+      {
+        "match_id": "575418",
+        "consensus": 0,
+        "consensus_has_score": true,
+        "models": {
+          "Gemini 3.6 Flash": null,
+          "Gemini 3.5 Flash-Lite": 8,
+          "Mistral Small Latest": null,
+          "Groq Qwen 3.6 27B": null,
+          "Groq Qwen 3.8 27B": 0,
+          "Cloudflare Clef-omni": 0,
+          "Cohere Command A+": 0,
+          "Groq GPT-OSS 120B": 0
+        }
+      },
+      {
+        "match_id": "575419",
+        "consensus": 0,
+        "consensus_has_score": true,
+        "models": {
+          "Gemini 3.6 Flash": null,
+          "Gemini 3.5 Flash-Lite": 0,
+          "Mistral Small Latest": null,
+          "Groq Qwen 3.6 27B": null,
+          "Groq Qwen 3.8 27B": 0,
+          "Cloudflare Clef-omni": 0,
+          "Cohere Command A+": 0,
+          "Groq GPT-OSS 120B": 0
+        }
+      },
+      {
+        "match_id": "575420",
+        "consensus": 0,
+        "consensus_has_score": true,
+        "models": {
+          "Gemini 3.6 Flash": null,
+          "Gemini 3.5 Flash-Lite": 0,
+          "Mistral Small Latest": null,
+          "Groq Qwen 3.6 27B": null,
+          "Groq Qwen 3.8 27B": 0,
+          "Cloudflare Clef-omni": 0,
+          "Cohere Command A+": 0,
+          "Groq GPT-OSS 120B": 0
+        }
+      },
+      {
+        "match_id": "575422",
+        "consensus": 0,
+        "consensus_has_score": false,
+        "models": {
+          "Gemini 3.6 Flash": null,
+          "Gemini 3.5 Flash-Lite": 0,
+          "Mistral Small Latest": null,
+          "Groq Qwen 3.6 27B": null,
+          "Groq Qwen 3.8 27B": 0,
+          "Cloudflare Clef-omni": 6,
+          "Cohere Command A+": 0,
+          "Groq GPT-OSS 120B": 6
+        }
+      },
+      {
+        "match_id": "575423",
+        "consensus": 4,
+        "consensus_has_score": true,
+        "models": {
+          "Gemini 3.6 Flash": null,
+          "Gemini 3.5 Flash-Lite": 4,
+          "Mistral Small Latest": null,
+          "Groq Qwen 3.6 27B": null,
+          "Groq Qwen 3.8 27B": 4,
+          "Cloudflare Clef-omni": 4,
+          "Cohere Command A+": 4,
+          "Groq GPT-OSS 120B": 4
+        }
+      },
+      {
+        "match_id": "575280",
+        "consensus": 4,
+        "consensus_has_score": false,
+        "models": {
+          "Gemini 3.6 Flash": null,
+          "Gemini 3.5 Flash-Lite": 4,
+          "Mistral Small Latest": null,
+          "Groq Qwen 3.6 27B": null,
+          "Groq Qwen 3.8 27B": 4,
+          "Cloudflare Clef-omni": 6,
+          "Cohere Command A+": 0,
+          "Groq GPT-OSS 120B": 6
+        }
+      },
+      {
+        "match_id": "575286",
+        "consensus": 0,
+        "consensus_has_score": false,
+        "models": {
+          "Gemini 3.6 Flash": null,
+          "Gemini 3.5 Flash-Lite": 0,
+          "Mistral Small Latest": null,
+          "Groq Qwen 3.6 27B": null,
+          "Groq Qwen 3.8 27B": 0,
+          "Cloudflare Clef-omni": 0,
+          "Cohere Command A+": 0,
+          "Groq GPT-OSS 120B": 0
+        }
+      },
+      {
+        "match_id": "575290",
+        "consensus": null,
+        "consensus_has_score": false,
+        "models": {
+          "Gemini 3.6 Flash": null,
+          "Gemini 3.5 Flash-Lite": 0,
+          "Mistral Small Latest": null,
+          "Groq Qwen 3.6 27B": null,
+          "Groq Qwen 3.8 27B": 0,
+          "Cloudflare Clef-omni": 8,
+          "Cohere Command A+": 0,
+          "Groq GPT-OSS 120B": 6
+        }
+      },
+      {
+        "match_id": "575295",
+        "consensus": 0,
+        "consensus_has_score": true,
+        "models": {
+          "Gemini 3.6 Flash": null,
+          "Gemini 3.5 Flash-Lite": 0,
+          "Mistral Small Latest": null,
+          "Groq Qwen 3.6 27B": null,
+          "Groq Qwen 3.8 27B": 0,
+          "Cloudflare Clef-omni": 0,
+          "Cohere Command A+": 0,
+          "Groq GPT-OSS 120B": 0
+        }
+      },
+      {
+        "match_id": "575315",
+        "consensus": 0,
+        "consensus_has_score": false,
+        "models": {
+          "Gemini 3.6 Flash": null,
+          "Gemini 3.5 Flash-Lite": 0,
+          "Mistral Small Latest": null,
+          "Groq Qwen 3.6 27B": null,
+          "Groq Qwen 3.8 27B": 0,
+          "Cloudflare Clef-omni": 0,
+          "Cohere Command A+": 0,
+          "Groq GPT-OSS 120B": 0
+        }
+      },
+      {
+        "match_id": "575322",
+        "consensus": 0,
+        "consensus_has_score": true,
+        "models": {
+          "Gemini 3.6 Flash": null,
+          "Gemini 3.5 Flash-Lite": 0,
+          "Mistral Small Latest": null,
+          "Groq Qwen 3.6 27B": null,
+          "Groq Qwen 3.8 27B": 0,
+          "Cloudflare Clef-omni": 0,
+          "Cohere Command A+": 0,
+          "Groq GPT-OSS 120B": 0
+        }
+      }
+    ],
+    "matches": 16,
+    "consensus": {
+      "matches": 15,
+      "points": 20,
+      "avg": 1.33,
+      "with_score": {
+        "matches": 8,
+        "points": 8,
+        "avg": 1.0
+      },
+      "outcome_only_max4": {
+        "matches": 7,
+        "points": 12,
+        "avg": 1.71
+      },
+      "no_consensus_matches": 1
+    },
+    "models": {
+      "Gemini 3.5 Flash-Lite": {
+        "own": {
+          "matches": 16,
+          "points": 36,
+          "avg": 2.25
+        },
+        "on_no_consensus_matches": {
+          "matches": 1,
+          "points": 0,
+          "avg": 0.0
+        },
+        "pairwise_vs_consensus": {
+          "common_matches": 15,
+          "model_points": 36,
+          "consensus_points": 20,
+          "model_avg": 2.4,
+          "consensus_avg": 1.33,
+          "model_better": 4,
+          "equal": 11,
+          "consensus_better": 0
+        }
+      },
+      "Groq Qwen 3.8 27B": {
+        "own": {
+          "matches": 16,
+          "points": 16,
+          "avg": 1.0
+        },
+        "on_no_consensus_matches": {
+          "matches": 1,
+          "points": 0,
+          "avg": 0.0
+        },
+        "pairwise_vs_consensus": {
+          "common_matches": 15,
+          "model_points": 16,
+          "consensus_points": 20,
+          "model_avg": 1.07,
+          "consensus_avg": 1.33,
+          "model_better": 0,
+          "equal": 14,
+          "consensus_better": 1
+        }
+      },
+      "Cloudflare Clef-omni": {
+        "own": {
+          "matches": 16,
+          "points": 32,
+          "avg": 2.0
+        },
+        "on_no_consensus_matches": {
+          "matches": 1,
+          "points": 8,
+          "avg": 8.0
+        },
+        "pairwise_vs_consensus": {
+          "common_matches": 15,
+          "model_points": 24,
+          "consensus_points": 20,
+          "model_avg": 1.6,
+          "consensus_avg": 1.33,
+          "model_better": 2,
+          "equal": 12,
+          "consensus_better": 1
+        }
+      },
+      "Cohere Command A+": {
+        "own": {
+          "matches": 16,
+          "points": 24,
+          "avg": 1.5
+        },
+        "on_no_consensus_matches": {
+          "matches": 1,
+          "points": 0,
+          "avg": 0.0
+        },
+        "pairwise_vs_consensus": {
+          "common_matches": 15,
+          "model_points": 24,
+          "consensus_points": 20,
+          "model_avg": 1.6,
+          "consensus_avg": 1.33,
+          "model_better": 3,
+          "equal": 11,
+          "consensus_better": 1
+        }
+      },
+      "Groq GPT-OSS 120B": {
+        "own": {
+          "matches": 16,
+          "points": 38,
+          "avg": 2.38
+        },
+        "on_no_consensus_matches": {
+          "matches": 1,
+          "points": 6,
+          "avg": 6.0
+        },
+        "pairwise_vs_consensus": {
+          "common_matches": 15,
+          "model_points": 32,
+          "consensus_points": 20,
+          "model_avg": 2.13,
+          "consensus_avg": 1.33,
+          "model_better": 4,
+          "equal": 11,
+          "consensus_better": 0
+        }
+      }
+    }
   }
 }
