@@ -14,17 +14,19 @@
     "2",
     "3",
     "4",
-    "5"
+    "5",
+    "6"
   ],
   "sources": {
     "1": "NATIVE_PREDICTION_ARCHIVE",
     "2": "NATIVE_PREDICTION_ARCHIVE",
     "3": "NATIVE_PREDICTION_ARCHIVE",
     "4": "NATIVE_PREDICTION_ARCHIVE",
-    "5": "NATIVE_PREDICTION_ARCHIVE"
+    "5": "NATIVE_PREDICTION_ARCHIVE",
+    "6": "NATIVE_PREDICTION_ARCHIVE"
   },
   "all": {
-    "matches": 81,
+    "matches": 97,
     "models": {
       "Gemini 3.6 Flash": {
         "matches": 27,
@@ -79,52 +81,52 @@
         }
       },
       "Gemini 3.5 Flash-Lite": {
-        "matches": 11,
-        "points": 44,
-        "avg": 4.0,
+        "matches": 27,
+        "points": 80,
+        "avg": 2.96,
         "vs": {
           "home_1_0": {
-            "reference_avg": 2.73,
+            "reference_avg": 2.3,
             "model_minus_reference": {
-              "matches": 11,
-              "mean": 1.27,
-              "better": 6,
-              "equal": 3,
-              "worse": 2,
-              "se": 1.41,
+              "matches": 27,
+              "mean": 0.67,
+              "better": 11,
+              "equal": 12,
+              "worse": 4,
+              "se": 0.68,
               "ci95": [
-                -1.45,
-                3.64
+                -0.67,
+                1.93
               ]
             }
           },
           "home_2_1": {
-            "reference_avg": 2.73,
+            "reference_avg": 2.52,
             "model_minus_reference": {
-              "matches": 11,
-              "mean": 1.27,
-              "better": 6,
-              "equal": 3,
-              "worse": 2,
-              "se": 1.41,
+              "matches": 27,
+              "mean": 0.44,
+              "better": 9,
+              "equal": 14,
+              "worse": 4,
+              "se": 0.7,
               "ci95": [
-                -1.27,
-                3.64
+                -0.96,
+                1.78
               ]
             }
           },
           "fixed_margin_2_1": {
-            "reference_avg": 3.27,
+            "reference_avg": 2.59,
             "model_minus_reference": {
-              "matches": 11,
-              "mean": 0.73,
-              "better": 2,
-              "equal": 9,
+              "matches": 27,
+              "mean": 0.37,
+              "better": 3,
+              "equal": 24,
               "worse": 0,
-              "se": 0.49,
+              "se": 0.21,
               "ci95": [
                 0.0,
-                1.82
+                0.81
               ]
             }
           }
@@ -183,208 +185,208 @@
         }
       },
       "Groq Qwen 3.8 27B": {
-        "matches": 65,
-        "points": 204,
-        "avg": 3.14,
+        "matches": 81,
+        "points": 220,
+        "avg": 2.72,
         "vs": {
           "home_1_0": {
-            "reference_avg": 2.62,
+            "reference_avg": 2.49,
             "model_minus_reference": {
-              "matches": 65,
-              "mean": 0.52,
-              "better": 22,
-              "equal": 28,
-              "worse": 15,
-              "se": 0.46,
+              "matches": 81,
+              "mean": 0.22,
+              "better": 24,
+              "equal": 37,
+              "worse": 20,
+              "se": 0.4,
               "ci95": [
-                -0.37,
-                1.42
+                -0.62,
+                0.99
               ]
             }
           },
           "home_2_1": {
-            "reference_avg": 2.49,
+            "reference_avg": 2.47,
             "model_minus_reference": {
-              "matches": 65,
-              "mean": 0.65,
-              "better": 21,
-              "equal": 32,
-              "worse": 12,
-              "se": 0.43,
+              "matches": 81,
+              "mean": 0.25,
+              "better": 23,
+              "equal": 41,
+              "worse": 17,
+              "se": 0.4,
               "ci95": [
-                -0.18,
-                1.51
+                -0.57,
+                1.01
               ]
             }
           },
           "fixed_margin_2_1": {
-            "reference_avg": 3.11,
+            "reference_avg": 2.74,
             "model_minus_reference": {
-              "matches": 65,
-              "mean": 0.03,
+              "matches": 81,
+              "mean": -0.02,
               "better": 4,
-              "equal": 57,
-              "worse": 4,
-              "se": 0.15,
+              "equal": 72,
+              "worse": 5,
+              "se": 0.13,
               "ci95": [
-                -0.25,
-                0.31
+                -0.3,
+                0.22
               ]
             }
           }
         }
       },
       "Cloudflare Clef-omni": {
-        "matches": 65,
-        "points": 166,
-        "avg": 2.55,
+        "matches": 81,
+        "points": 198,
+        "avg": 2.44,
         "vs": {
           "home_1_0": {
-            "reference_avg": 2.62,
+            "reference_avg": 2.49,
             "model_minus_reference": {
-              "matches": 65,
-              "mean": -0.06,
-              "better": 20,
-              "equal": 22,
-              "worse": 23,
-              "se": 0.51,
+              "matches": 81,
+              "mean": -0.05,
+              "better": 24,
+              "equal": 29,
+              "worse": 28,
+              "se": 0.46,
               "ci95": [
-                -1.08,
+                -0.99,
+                0.86
+              ]
+            }
+          },
+          "home_2_1": {
+            "reference_avg": 2.47,
+            "model_minus_reference": {
+              "matches": 81,
+              "mean": -0.02,
+              "better": 24,
+              "equal": 30,
+              "worse": 27,
+              "se": 0.46,
+              "ci95": [
+                -0.96,
                 0.89
               ]
             }
           },
-          "home_2_1": {
-            "reference_avg": 2.49,
-            "model_minus_reference": {
-              "matches": 65,
-              "mean": 0.06,
-              "better": 20,
-              "equal": 23,
-              "worse": 22,
-              "se": 0.5,
-              "ci95": [
-                -0.92,
-                0.98
-              ]
-            }
-          },
           "fixed_margin_2_1": {
-            "reference_avg": 2.65,
+            "reference_avg": 2.54,
             "model_minus_reference": {
-              "matches": 65,
-              "mean": -0.09,
-              "better": 6,
-              "equal": 49,
-              "worse": 10,
-              "se": 0.17,
+              "matches": 81,
+              "mean": -0.1,
+              "better": 7,
+              "equal": 63,
+              "worse": 11,
+              "se": 0.15,
               "ci95": [
-                -0.43,
-                0.25
-              ]
-            }
-          }
-        }
-      },
-      "Cohere Command A+": {
-        "matches": 71,
-        "points": 216,
-        "avg": 3.04,
-        "vs": {
-          "home_1_0": {
-            "reference_avg": 2.93,
-            "model_minus_reference": {
-              "matches": 71,
-              "mean": 0.11,
-              "better": 11,
-              "equal": 51,
-              "worse": 9,
-              "se": 0.23,
-              "ci95": [
-                -0.34,
-                0.59
-              ]
-            }
-          },
-          "home_2_1": {
-            "reference_avg": 2.9,
-            "model_minus_reference": {
-              "matches": 71,
-              "mean": 0.14,
-              "better": 8,
-              "equal": 58,
-              "worse": 5,
-              "se": 0.23,
-              "ci95": [
-                -0.31,
-                0.59
-              ]
-            }
-          },
-          "fixed_margin_2_1": {
-            "reference_avg": 3.04,
-            "model_minus_reference": {
-              "matches": 71,
-              "mean": 0.0,
-              "better": 2,
-              "equal": 66,
-              "worse": 3,
-              "se": 0.08,
-              "ci95": [
-                -0.14,
+                -0.4,
                 0.17
               ]
             }
           }
         }
       },
-      "Groq GPT-OSS 120B": {
-        "matches": 78,
-        "points": 242,
-        "avg": 3.1,
+      "Cohere Command A+": {
+        "matches": 87,
+        "points": 240,
+        "avg": 2.76,
         "vs": {
           "home_1_0": {
-            "reference_avg": 2.64,
+            "reference_avg": 2.76,
             "model_minus_reference": {
-              "matches": 78,
-              "mean": 0.46,
-              "better": 23,
-              "equal": 38,
-              "worse": 17,
-              "se": 0.41,
+              "matches": 87,
+              "mean": 0.0,
+              "better": 14,
+              "equal": 61,
+              "worse": 12,
+              "se": 0.23,
               "ci95": [
-                -0.36,
-                1.26
+                -0.41,
+                0.44
               ]
             }
           },
           "home_2_1": {
-            "reference_avg": 2.56,
+            "reference_avg": 2.8,
             "model_minus_reference": {
-              "matches": 78,
-              "mean": 0.54,
-              "better": 21,
-              "equal": 41,
-              "worse": 16,
-              "se": 0.39,
+              "matches": 87,
+              "mean": -0.05,
+              "better": 10,
+              "equal": 69,
+              "worse": 8,
+              "se": 0.24,
               "ci95": [
-                -0.23,
-                1.31
+                -0.48,
+                0.39
               ]
             }
           },
           "fixed_margin_2_1": {
-            "reference_avg": 3.15,
+            "reference_avg": 2.74,
             "model_minus_reference": {
-              "matches": 78,
-              "mean": -0.05,
-              "better": 6,
-              "equal": 63,
-              "worse": 9,
-              "se": 0.13,
+              "matches": 87,
+              "mean": 0.02,
+              "better": 3,
+              "equal": 81,
+              "worse": 3,
+              "se": 0.07,
               "ci95": [
-                -0.31,
-                0.21
+                -0.11,
+                0.16
+              ]
+            }
+          }
+        }
+      },
+      "Groq GPT-OSS 120B": {
+        "matches": 94,
+        "points": 280,
+        "avg": 2.98,
+        "vs": {
+          "home_1_0": {
+            "reference_avg": 2.53,
+            "model_minus_reference": {
+              "matches": 94,
+              "mean": 0.45,
+              "better": 28,
+              "equal": 45,
+              "worse": 21,
+              "se": 0.38,
+              "ci95": [
+                -0.3,
+                1.17
+              ]
+            }
+          },
+          "home_2_1": {
+            "reference_avg": 2.53,
+            "model_minus_reference": {
+              "matches": 94,
+              "mean": 0.45,
+              "better": 26,
+              "equal": 48,
+              "worse": 20,
+              "se": 0.37,
+              "ci95": [
+                -0.3,
+                1.17
+              ]
+            }
+          },
+          "fixed_margin_2_1": {
+            "reference_avg": 3.04,
+            "model_minus_reference": {
+              "matches": 94,
+              "mean": -0.06,
+              "better": 8,
+              "equal": 75,
+              "worse": 11,
+              "se": 0.12,
+              "ci95": [
+                -0.3,
+                0.17
               ]
             }
           }
@@ -392,41 +394,41 @@
       }
     },
     "baselines_on_all_matches": {
-      "home_1_0": 2.67,
-      "home_2_1": 2.62
+      "home_1_0": 2.56,
+      "home_2_1": 2.58
     },
     "consensus": {
-      "matches": 69,
-      "points": 216,
-      "avg": 3.13,
+      "matches": 84,
+      "points": 236,
+      "avg": 2.81,
       "vs": {
         "home_1_0": {
-          "reference_avg": 2.64,
+          "reference_avg": 2.55,
           "model_minus_reference": {
-            "matches": 69,
-            "mean": 0.49,
-            "better": 20,
-            "equal": 38,
-            "worse": 11,
-            "se": 0.37,
+            "matches": 84,
+            "mean": 0.26,
+            "better": 22,
+            "equal": 46,
+            "worse": 16,
+            "se": 0.33,
             "ci95": [
-              -0.26,
-              1.19
+              -0.38,
+              0.88
             ]
           }
         },
         "home_2_1": {
-          "reference_avg": 2.58,
+          "reference_avg": 2.57,
           "model_minus_reference": {
-            "matches": 69,
-            "mean": 0.55,
-            "better": 18,
-            "equal": 41,
-            "worse": 10,
-            "se": 0.35,
+            "matches": 84,
+            "mean": 0.24,
+            "better": 20,
+            "equal": 49,
+            "worse": 15,
+            "se": 0.34,
             "ci95": [
-              -0.14,
-              1.22
+              -0.4,
+              0.88
             ]
           }
         }
@@ -792,7 +794,7 @@
     }
   },
   "out_of_sample": {
-    "matches": 32,
+    "matches": 48,
     "models": {
       "Gemini 3.6 Flash": {
         "matches": 12,
@@ -847,260 +849,260 @@
         }
       },
       "Gemini 3.5 Flash-Lite": {
-        "matches": 11,
-        "points": 44,
-        "avg": 4.0,
+        "matches": 27,
+        "points": 80,
+        "avg": 2.96,
         "vs": {
           "home_1_0": {
-            "reference_avg": 2.73,
+            "reference_avg": 2.3,
             "model_minus_reference": {
-              "matches": 11,
-              "mean": 1.27,
-              "better": 6,
-              "equal": 3,
-              "worse": 2,
-              "se": 1.41,
+              "matches": 27,
+              "mean": 0.67,
+              "better": 11,
+              "equal": 12,
+              "worse": 4,
+              "se": 0.68,
               "ci95": [
-                -1.45,
-                3.64
+                -0.67,
+                1.93
               ]
             }
           },
           "home_2_1": {
-            "reference_avg": 2.73,
+            "reference_avg": 2.52,
             "model_minus_reference": {
-              "matches": 11,
-              "mean": 1.27,
-              "better": 6,
-              "equal": 3,
-              "worse": 2,
-              "se": 1.41,
+              "matches": 27,
+              "mean": 0.44,
+              "better": 9,
+              "equal": 14,
+              "worse": 4,
+              "se": 0.7,
               "ci95": [
-                -1.27,
-                3.64
+                -0.96,
+                1.78
               ]
             }
           },
           "fixed_margin_2_1": {
-            "reference_avg": 3.27,
+            "reference_avg": 2.59,
             "model_minus_reference": {
-              "matches": 11,
-              "mean": 0.73,
-              "better": 2,
-              "equal": 9,
+              "matches": 27,
+              "mean": 0.37,
+              "better": 3,
+              "equal": 24,
               "worse": 0,
-              "se": 0.49,
+              "se": 0.21,
               "ci95": [
                 0.0,
-                1.82
+                0.81
               ]
             }
           }
         }
       },
       "Groq Qwen 3.8 27B": {
-        "matches": 32,
-        "points": 112,
-        "avg": 3.5,
+        "matches": 48,
+        "points": 128,
+        "avg": 2.67,
         "vs": {
           "home_1_0": {
-            "reference_avg": 2.06,
+            "reference_avg": 2.04,
             "model_minus_reference": {
-              "matches": 32,
-              "mean": 1.44,
-              "better": 15,
-              "equal": 12,
-              "worse": 5,
-              "se": 0.69,
+              "matches": 48,
+              "mean": 0.62,
+              "better": 17,
+              "equal": 21,
+              "worse": 10,
+              "se": 0.55,
               "ci95": [
-                0.06,
-                2.69
+                -0.46,
+                1.71
               ]
             }
           },
           "home_2_1": {
-            "reference_avg": 2.06,
+            "reference_avg": 2.17,
             "model_minus_reference": {
-              "matches": 32,
-              "mean": 1.44,
-              "better": 14,
-              "equal": 14,
-              "worse": 4,
-              "se": 0.68,
-              "ci95": [
-                0.06,
-                2.75
-              ]
-            }
-          },
-          "fixed_margin_2_1": {
-            "reference_avg": 3.38,
-            "model_minus_reference": {
-              "matches": 32,
-              "mean": 0.12,
-              "better": 3,
-              "equal": 27,
-              "worse": 2,
-              "se": 0.24,
-              "ci95": [
-                -0.31,
-                0.62
-              ]
-            }
-          }
-        }
-      },
-      "Cloudflare Clef-omni": {
-        "matches": 32,
-        "points": 96,
-        "avg": 3.0,
-        "vs": {
-          "home_1_0": {
-            "reference_avg": 2.06,
-            "model_minus_reference": {
-              "matches": 32,
-              "mean": 0.94,
-              "better": 13,
-              "equal": 12,
-              "worse": 7,
-              "se": 0.77,
-              "ci95": [
-                -0.56,
-                2.38
-              ]
-            }
-          },
-          "home_2_1": {
-            "reference_avg": 2.06,
-            "model_minus_reference": {
-              "matches": 32,
-              "mean": 0.94,
-              "better": 13,
-              "equal": 12,
-              "worse": 7,
-              "se": 0.78,
+              "matches": 48,
+              "mean": 0.5,
+              "better": 16,
+              "equal": 23,
+              "worse": 9,
+              "se": 0.57,
               "ci95": [
                 -0.62,
-                2.38
-              ]
-            }
-          },
-          "fixed_margin_2_1": {
-            "reference_avg": 3.0,
-            "model_minus_reference": {
-              "matches": 32,
-              "mean": 0.0,
-              "better": 4,
-              "equal": 23,
-              "worse": 5,
-              "se": 0.27,
-              "ci95": [
-                -0.5,
-                0.5
-              ]
-            }
-          }
-        }
-      },
-      "Cohere Command A+": {
-        "matches": 30,
-        "points": 76,
-        "avg": 2.53,
-        "vs": {
-          "home_1_0": {
-            "reference_avg": 2.2,
-            "model_minus_reference": {
-              "matches": 30,
-              "mean": 0.33,
-              "better": 7,
-              "equal": 19,
-              "worse": 4,
-              "se": 0.49,
-              "ci95": [
-                -0.67,
-                1.27
-              ]
-            }
-          },
-          "home_2_1": {
-            "reference_avg": 2.2,
-            "model_minus_reference": {
-              "matches": 30,
-              "mean": 0.33,
-              "better": 6,
-              "equal": 21,
-              "worse": 3,
-              "se": 0.5,
-              "ci95": [
-                -0.67,
-                1.27
+                1.62
               ]
             }
           },
           "fixed_margin_2_1": {
             "reference_avg": 2.67,
             "model_minus_reference": {
-              "matches": 30,
-              "mean": -0.13,
-              "better": 0,
-              "equal": 28,
-              "worse": 2,
-              "se": 0.09,
+              "matches": 48,
+              "mean": 0.0,
+              "better": 3,
+              "equal": 42,
+              "worse": 3,
+              "se": 0.18,
               "ci95": [
                 -0.33,
-                0.0
+                0.38
+              ]
+            }
+          }
+        }
+      },
+      "Cloudflare Clef-omni": {
+        "matches": 48,
+        "points": 128,
+        "avg": 2.67,
+        "vs": {
+          "home_1_0": {
+            "reference_avg": 2.04,
+            "model_minus_reference": {
+              "matches": 48,
+              "mean": 0.62,
+              "better": 17,
+              "equal": 19,
+              "worse": 12,
+              "se": 0.62,
+              "ci95": [
+                -0.58,
+                1.83
+              ]
+            }
+          },
+          "home_2_1": {
+            "reference_avg": 2.17,
+            "model_minus_reference": {
+              "matches": 48,
+              "mean": 0.5,
+              "better": 17,
+              "equal": 19,
+              "worse": 12,
+              "se": 0.65,
+              "ci95": [
+                -0.79,
+                1.75
+              ]
+            }
+          },
+          "fixed_margin_2_1": {
+            "reference_avg": 2.71,
+            "model_minus_reference": {
+              "matches": 48,
+              "mean": -0.04,
+              "better": 5,
+              "equal": 37,
+              "worse": 6,
+              "se": 0.2,
+              "ci95": [
+                -0.42,
+                0.38
+              ]
+            }
+          }
+        }
+      },
+      "Cohere Command A+": {
+        "matches": 46,
+        "points": 100,
+        "avg": 2.17,
+        "vs": {
+          "home_1_0": {
+            "reference_avg": 2.13,
+            "model_minus_reference": {
+              "matches": 46,
+              "mean": 0.04,
+              "better": 10,
+              "equal": 29,
+              "worse": 7,
+              "se": 0.4,
+              "ci95": [
+                -0.7,
+                0.83
+              ]
+            }
+          },
+          "home_2_1": {
+            "reference_avg": 2.26,
+            "model_minus_reference": {
+              "matches": 46,
+              "mean": -0.09,
+              "better": 8,
+              "equal": 32,
+              "worse": 6,
+              "se": 0.43,
+              "ci95": [
+                -0.96,
+                0.74
+              ]
+            }
+          },
+          "fixed_margin_2_1": {
+            "reference_avg": 2.22,
+            "model_minus_reference": {
+              "matches": 46,
+              "mean": -0.04,
+              "better": 1,
+              "equal": 43,
+              "worse": 2,
+              "se": 0.08,
+              "ci95": [
+                -0.22,
+                0.09
               ]
             }
           }
         }
       },
       "Groq GPT-OSS 120B": {
-        "matches": 30,
-        "points": 102,
-        "avg": 3.4,
+        "matches": 46,
+        "points": 140,
+        "avg": 3.04,
         "vs": {
           "home_1_0": {
-            "reference_avg": 1.87,
+            "reference_avg": 1.91,
             "model_minus_reference": {
-              "matches": 30,
-              "mean": 1.53,
-              "better": 14,
-              "equal": 9,
-              "worse": 7,
-              "se": 0.78,
+              "matches": 46,
+              "mean": 1.13,
+              "better": 19,
+              "equal": 16,
+              "worse": 11,
+              "se": 0.6,
               "ci95": [
-                0.07,
-                3.0
+                -0.04,
+                2.35
               ]
             }
           },
           "home_2_1": {
-            "reference_avg": 1.8,
+            "reference_avg": 2.0,
             "model_minus_reference": {
-              "matches": 30,
-              "mean": 1.6,
-              "better": 14,
-              "equal": 10,
-              "worse": 6,
-              "se": 0.78,
+              "matches": 46,
+              "mean": 1.04,
+              "better": 19,
+              "equal": 17,
+              "worse": 10,
+              "se": 0.64,
               "ci95": [
-                0.07,
-                3.07
+                -0.22,
+                2.3
               ]
             }
           },
           "fixed_margin_2_1": {
-            "reference_avg": 3.47,
+            "reference_avg": 3.13,
             "model_minus_reference": {
-              "matches": 30,
-              "mean": -0.07,
-              "better": 3,
-              "equal": 22,
-              "worse": 5,
-              "se": 0.28,
+              "matches": 46,
+              "mean": -0.09,
+              "better": 5,
+              "equal": 34,
+              "worse": 7,
+              "se": 0.21,
               "ci95": [
-                -0.6,
-                0.47
+                -0.52,
+                0.35
               ]
             }
           }
@@ -1108,41 +1110,41 @@
       }
     },
     "baselines_on_all_matches": {
-      "home_1_0": 2.06,
-      "home_2_1": 2.06
+      "home_1_0": 2.04,
+      "home_2_1": 2.17
     },
     "consensus": {
-      "matches": 29,
-      "points": 92,
-      "avg": 3.17,
+      "matches": 44,
+      "points": 112,
+      "avg": 2.55,
       "vs": {
         "home_1_0": {
-          "reference_avg": 1.66,
+          "reference_avg": 1.82,
           "model_minus_reference": {
-            "matches": 29,
-            "mean": 1.52,
-            "better": 13,
-            "equal": 13,
-            "worse": 3,
-            "se": 0.63,
+            "matches": 44,
+            "mean": 0.73,
+            "better": 15,
+            "equal": 21,
+            "worse": 8,
+            "se": 0.51,
             "ci95": [
-              0.28,
-              2.69
+              -0.27,
+              1.73
             ]
           }
         },
         "home_2_1": {
-          "reference_avg": 1.66,
+          "reference_avg": 1.95,
           "model_minus_reference": {
-            "matches": 29,
-            "mean": 1.52,
-            "better": 13,
-            "equal": 13,
-            "worse": 3,
-            "se": 0.64,
+            "matches": 44,
+            "mean": 0.59,
+            "better": 15,
+            "equal": 21,
+            "worse": 8,
+            "se": 0.55,
             "ci95": [
-              0.28,
-              2.69
+              -0.5,
+              1.64
             ]
           }
         }
