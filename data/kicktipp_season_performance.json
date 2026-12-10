@@ -5,7 +5,8 @@
     "2",
     "3",
     "4",
-    "5"
+    "5",
+    "6"
   ],
   "models": {
     "Gemini 3.6 Flash": {
@@ -31,33 +32,35 @@
         "2": 0,
         "3": 18,
         "4": 48,
-        "5": 0
+        "5": 0,
+        "6": 0
       }
     },
     "Gemini 3.5 Flash-Lite": {
-      "matchdays": 1,
-      "points": 44,
-      "successful_predictions": 11,
+      "matchdays": 2,
+      "points": 80,
+      "successful_predictions": 27,
       "failed_predictions": 5,
-      "prediction_opportunities": 16,
-      "exact": 2,
-      "outcome": 8,
-      "avg": 4.0,
-      "coverage_pct": 68.8,
-      "outcome_pct": 72.7,
-      "point_efficiency_pct": 50.0,
+      "prediction_opportunities": 32,
+      "exact": 4,
+      "outcome": 14,
+      "avg": 2.96,
+      "coverage_pct": 84.4,
+      "outcome_pct": 51.9,
+      "point_efficiency_pct": 37.0,
       "point_distribution": {
-        "8": 2,
-        "6": 2,
-        "4": 4,
-        "0": 3
+        "8": 4,
+        "6": 4,
+        "4": 6,
+        "0": 13
       },
       "week_points": {
         "1": 0,
         "2": 0,
         "3": 0,
         "4": 0,
-        "5": 44
+        "5": 44,
+        "6": 36
       }
     },
     "Mistral Small Latest": {
@@ -83,7 +86,8 @@
         "2": 0,
         "3": 0,
         "4": 0,
-        "5": 0
+        "5": 0,
+        "6": 0
       }
     },
     "Groq Qwen 3.6 27B": {
@@ -109,139 +113,145 @@
         "2": 0,
         "3": 0,
         "4": 0,
-        "5": 0
+        "5": 0,
+        "6": 0
       }
     },
     "Groq Qwen 3.8 27B": {
-      "matchdays": 4,
-      "points": 204,
-      "successful_predictions": 65,
+      "matchdays": 5,
+      "points": 220,
+      "successful_predictions": 81,
       "failed_predictions": 0,
-      "prediction_opportunities": 65,
+      "prediction_opportunities": 81,
       "exact": 4,
-      "outcome": 41,
-      "avg": 3.14,
+      "outcome": 45,
+      "avg": 2.72,
       "coverage_pct": 100.0,
-      "outcome_pct": 63.1,
-      "point_efficiency_pct": 39.2,
+      "outcome_pct": 55.6,
+      "point_efficiency_pct": 34.0,
       "point_distribution": {
         "8": 4,
         "6": 12,
-        "4": 25,
-        "0": 24
+        "4": 29,
+        "0": 36
       },
       "week_points": {
         "1": 0,
         "2": 48,
         "3": 44,
         "4": 56,
-        "5": 56
+        "5": 56,
+        "6": 16
       }
     },
     "Cloudflare Clef-omni": {
-      "matchdays": 4,
-      "points": 166,
-      "successful_predictions": 65,
+      "matchdays": 5,
+      "points": 198,
+      "successful_predictions": 81,
       "failed_predictions": 0,
-      "prediction_opportunities": 65,
-      "exact": 4,
-      "outcome": 35,
-      "avg": 2.55,
+      "prediction_opportunities": 81,
+      "exact": 5,
+      "outcome": 41,
+      "avg": 2.44,
       "coverage_pct": 100.0,
-      "outcome_pct": 53.8,
-      "point_efficiency_pct": 31.9,
+      "outcome_pct": 50.6,
+      "point_efficiency_pct": 30.6,
       "point_distribution": {
-        "8": 4,
-        "6": 5,
-        "4": 26,
-        "0": 30
+        "8": 5,
+        "6": 7,
+        "4": 29,
+        "0": 40
       },
       "week_points": {
         "1": 0,
         "2": 34,
         "3": 36,
         "4": 48,
-        "5": 48
+        "5": 48,
+        "6": 32
       }
     },
     "Cohere Command A+": {
-      "matchdays": 5,
-      "points": 216,
-      "successful_predictions": 71,
+      "matchdays": 6,
+      "points": 240,
+      "successful_predictions": 87,
       "failed_predictions": 10,
-      "prediction_opportunities": 81,
-      "exact": 4,
-      "outcome": 45,
-      "avg": 3.04,
-      "coverage_pct": 87.7,
-      "outcome_pct": 63.4,
-      "point_efficiency_pct": 38.0,
+      "prediction_opportunities": 97,
+      "exact": 5,
+      "outcome": 49,
+      "avg": 2.76,
+      "coverage_pct": 89.7,
+      "outcome_pct": 56.3,
+      "point_efficiency_pct": 34.5,
       "point_distribution": {
-        "8": 4,
-        "6": 10,
-        "4": 31,
-        "0": 26
+        "8": 5,
+        "6": 12,
+        "4": 32,
+        "0": 38
       },
       "week_points": {
         "1": 48,
         "2": 38,
         "3": 54,
         "4": 36,
-        "5": 40
+        "5": 40,
+        "6": 24
       }
     },
     "Groq GPT-OSS 120B": {
-      "matchdays": 5,
-      "points": 242,
-      "successful_predictions": 78,
+      "matchdays": 6,
+      "points": 280,
+      "successful_predictions": 94,
       "failed_predictions": 3,
-      "prediction_opportunities": 81,
+      "prediction_opportunities": 97,
       "exact": 7,
-      "outcome": 49,
-      "avg": 3.1,
-      "coverage_pct": 96.3,
-      "outcome_pct": 62.8,
-      "point_efficiency_pct": 38.8,
+      "outcome": 56,
+      "avg": 2.98,
+      "coverage_pct": 96.9,
+      "outcome_pct": 59.6,
+      "point_efficiency_pct": 37.2,
       "point_distribution": {
         "8": 7,
-        "6": 9,
-        "4": 33,
-        "0": 29
+        "6": 14,
+        "4": 35,
+        "0": 38
       },
       "week_points": {
         "1": 58,
         "2": 36,
         "3": 46,
         "4": 54,
-        "5": 48
+        "5": 48,
+        "6": 38
       }
     }
   },
   "consensus": {
-    "matchdays": 5,
-    "evaluated_matches": 90,
-    "matches": 69,
-    "points": 216,
+    "matchdays": 6,
+    "evaluated_matches": 108,
+    "matches": 84,
+    "points": 236,
     "exact": 4,
-    "outcome": 47,
-    "no_consensus": 21,
-    "score_split": 29,
-    "avg": 3.13,
+    "outcome": 52,
+    "no_consensus": 24,
+    "score_split": 36,
+    "avg": 2.81,
     "point_distribution": {
       "8": 4,
       "6": 6,
-      "4": 37,
-      "0": 22
+      "4": 42,
+      "0": 32
     },
-    "outcome_pct": 68.1,
-    "point_efficiency_pct": 39.1,
-    "coverage_pct": 76.7,
+    "outcome_pct": 61.9,
+    "point_efficiency_pct": 35.1,
+    "coverage_pct": 77.8,
     "week_points": {
       "1": 46,
       "2": 36,
       "3": 42,
       "4": 46,
-      "5": 46
+      "5": 46,
+      "6": 20
     }
   }
 }

@@ -1937,5 +1937,407 @@
       "season": "SENT"
     },
     "prepared_run_key": "45763455996-1"
+  },
+  "6": {
+    "scoring_rule": "kicktipp:8-6-4-0:REGULAR_90:v1",
+    "season": "2026/27",
+    "matchday": 6,
+    "status": "FINAL",
+    "finalized_at": "2026-12-10T15:36:26.438376+00:00",
+    "planned_matches": 18,
+    "evaluated_matches": 16,
+    "unavailable_matches": 2,
+    "postponed_matches": 0,
+    "pending_matches": 0,
+    "matches": [
+      {
+        "match_id": "575413",
+        "home": "Villarreal CF",
+        "away": "Sabah FK",
+        "utcDate": "2026-12-08T17:45:00Z",
+        "status": "EVALUATED",
+        "provider_status": "FINISHED",
+        "verified_score": {
+          "home": 4,
+          "away": 2
+        }
+      },
+      {
+        "match_id": "575414",
+        "home": "Viking FK",
+        "away": "Feyenoord Rotterdam",
+        "utcDate": "2026-12-08T17:45:00Z",
+        "status": "EVALUATED",
+        "provider_status": "FINISHED",
+        "verified_score": {
+          "home": 3,
+          "away": 2
+        }
+      },
+      {
+        "match_id": "575415",
+        "home": "FC Barcelona",
+        "away": "Manchester City FC",
+        "utcDate": "2026-12-08T20:00:00Z",
+        "status": "EVALUATED",
+        "provider_status": "FINISHED",
+        "verified_score": {
+          "home": 2,
+          "away": 1
+        }
+      },
+      {
+        "match_id": "575416",
+        "home": "Aston Villa FC",
+        "away": "Paris Saint-Germain FC",
+        "utcDate": "2026-12-08T20:00:00Z",
+        "status": "EVALUATED",
+        "provider_status": "FINISHED",
+        "verified_score": {
+          "home": 1,
+          "away": 1
+        }
+      },
+      {
+        "match_id": "575417",
+        "home": "FC Bayern München",
+        "away": "SK Slavia Praha",
+        "utcDate": "2026-12-08T20:00:00Z",
+        "status": "EVALUATED",
+        "provider_status": "FINISHED",
+        "verified_score": {
+          "home": 3,
+          "away": 5
+        }
+      },
+      {
+        "match_id": "575418",
+        "home": "SSC Napoli",
+        "away": "Club Brugge KV",
+        "utcDate": "2026-12-08T20:00:00Z",
+        "status": "EVALUATED",
+        "provider_status": "FINISHED",
+        "verified_score": {
+          "home": 2,
+          "away": 1
+        }
+      },
+      {
+        "match_id": "575419",
+        "home": "AS Roma",
+        "away": "Sporting Clube de Portugal",
+        "utcDate": "2026-12-08T20:00:00Z",
+        "status": "EVALUATED",
+        "provider_status": "FINISHED",
+        "verified_score": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      {
+        "match_id": "575420",
+        "home": "Manchester United FC",
+        "away": "RB Leipzig",
+        "utcDate": "2026-12-08T20:00:00Z",
+        "status": "EVALUATED",
+        "provider_status": "FINISHED",
+        "verified_score": {
+          "home": 1,
+          "away": 1
+        }
+      },
+      {
+        "match_id": "575421",
+        "home": "PAE AEK",
+        "away": "Galatasaray SK",
+        "utcDate": "2026-12-08T20:00:00Z",
+        "status": "UNAVAILABLE",
+        "provider_status": "FINISHED",
+        "verified_score": {
+          "home": 3,
+          "away": 3
+        }
+      },
+      {
+        "match_id": "575422",
+        "home": "Real Betis Balompié",
+        "away": "Como 1907",
+        "utcDate": "2026-12-09T17:45:00Z",
+        "status": "EVALUATED",
+        "provider_status": "FINISHED",
+        "verified_score": {
+          "home": 0,
+          "away": 0
+        }
+      },
+      {
+        "match_id": "575423",
+        "home": "ŠK Slovan Bratislava",
+        "away": "FK Shakhtar Donetsk",
+        "utcDate": "2026-12-09T17:45:00Z",
+        "status": "EVALUATED",
+        "provider_status": "FINISHED",
+        "verified_score": {
+          "home": 0,
+          "away": 3
+        }
+      },
+      {
+        "match_id": "575280",
+        "home": "Arsenal FC",
+        "away": "Real Madrid CF",
+        "utcDate": "2026-12-09T20:00:00Z",
+        "status": "EVALUATED",
+        "provider_status": "FINISHED",
+        "verified_score": {
+          "home": 2,
+          "away": 4
+        }
+      },
+      {
+        "match_id": "575286",
+        "home": "Borussia Dortmund",
+        "away": "FC Internazionale Milano",
+        "utcDate": "2026-12-09T20:00:00Z",
+        "status": "EVALUATED",
+        "provider_status": "FINISHED",
+        "verified_score": {
+          "home": 2,
+          "away": 1
+        }
+      },
+      {
+        "match_id": "575290",
+        "home": "PSV",
+        "away": "Club Atlético de Madrid",
+        "utcDate": "2026-12-09T20:00:00Z",
+        "status": "EVALUATED",
+        "provider_status": "FINISHED",
+        "verified_score": {
+          "home": 1,
+          "away": 1
+        }
+      },
+      {
+        "match_id": "575295",
+        "home": "Liverpool FC",
+        "away": "FC Porto",
+        "utcDate": "2026-12-09T20:00:00Z",
+        "status": "EVALUATED",
+        "provider_status": "FINISHED",
+        "verified_score": {
+          "home": 1,
+          "away": 2
+        }
+      },
+      {
+        "match_id": "575315",
+        "home": "Racing Club de Lens",
+        "away": "FK Bodø/Glimt",
+        "utcDate": "2026-12-09T20:00:00Z",
+        "status": "EVALUATED",
+        "provider_status": "FINISHED",
+        "verified_score": {
+          "home": 4,
+          "away": 0
+        }
+      },
+      {
+        "match_id": "575317",
+        "home": "LASK Linz",
+        "away": "Fenerbahçe SK",
+        "utcDate": "2026-12-09T20:00:00Z",
+        "status": "UNAVAILABLE",
+        "provider_status": "FINISHED",
+        "verified_score": {
+          "home": 2,
+          "away": 2
+        }
+      },
+      {
+        "match_id": "575322",
+        "home": "VfB Stuttgart",
+        "away": "Lille OSC",
+        "utcDate": "2026-12-09T20:00:00Z",
+        "status": "EVALUATED",
+        "provider_status": "FINISHED",
+        "verified_score": {
+          "home": 0,
+          "away": 1
+        }
+      }
+    ],
+    "stats": {
+      "models": {
+        "Gemini 3.6 Flash": {
+          "prediction_opportunities": 0,
+          "successful_predictions": 0,
+          "failed_predictions": 0,
+          "points": 0,
+          "exact": 0,
+          "outcome": 0,
+          "avg": 0,
+          "coverage_pct": 0,
+          "point_distribution": {
+            "8": 0,
+            "6": 0,
+            "4": 0,
+            "0": 0
+          },
+          "outcome_pct": 0,
+          "point_efficiency_pct": 0
+        },
+        "Gemini 3.5 Flash-Lite": {
+          "prediction_opportunities": 16,
+          "successful_predictions": 16,
+          "failed_predictions": 0,
+          "points": 36,
+          "exact": 2,
+          "outcome": 6,
+          "avg": 2.25,
+          "coverage_pct": 100.0,
+          "point_distribution": {
+            "8": 2,
+            "6": 2,
+            "4": 2,
+            "0": 10
+          },
+          "outcome_pct": 37.5,
+          "point_efficiency_pct": 28.1
+        },
+        "Mistral Small Latest": {
+          "prediction_opportunities": 0,
+          "successful_predictions": 0,
+          "failed_predictions": 0,
+          "points": 0,
+          "exact": 0,
+          "outcome": 0,
+          "avg": 0,
+          "coverage_pct": 0,
+          "point_distribution": {
+            "8": 0,
+            "6": 0,
+            "4": 0,
+            "0": 0
+          },
+          "outcome_pct": 0,
+          "point_efficiency_pct": 0
+        },
+        "Groq Qwen 3.6 27B": {
+          "prediction_opportunities": 0,
+          "successful_predictions": 0,
+          "failed_predictions": 0,
+          "points": 0,
+          "exact": 0,
+          "outcome": 0,
+          "avg": 0,
+          "coverage_pct": 0,
+          "point_distribution": {
+            "8": 0,
+            "6": 0,
+            "4": 0,
+            "0": 0
+          },
+          "outcome_pct": 0,
+          "point_efficiency_pct": 0
+        },
+        "Groq Qwen 3.8 27B": {
+          "prediction_opportunities": 16,
+          "successful_predictions": 16,
+          "failed_predictions": 0,
+          "points": 16,
+          "exact": 0,
+          "outcome": 4,
+          "avg": 1.0,
+          "coverage_pct": 100.0,
+          "point_distribution": {
+            "8": 0,
+            "6": 0,
+            "4": 4,
+            "0": 12
+          },
+          "outcome_pct": 25.0,
+          "point_efficiency_pct": 12.5
+        },
+        "Cloudflare Clef-omni": {
+          "prediction_opportunities": 16,
+          "successful_predictions": 16,
+          "failed_predictions": 0,
+          "points": 32,
+          "exact": 1,
+          "outcome": 6,
+          "avg": 2.0,
+          "coverage_pct": 100.0,
+          "point_distribution": {
+            "8": 1,
+            "6": 2,
+            "4": 3,
+            "0": 10
+          },
+          "outcome_pct": 37.5,
+          "point_efficiency_pct": 25.0
+        },
+        "Cohere Command A+": {
+          "prediction_opportunities": 16,
+          "successful_predictions": 16,
+          "failed_predictions": 0,
+          "points": 24,
+          "exact": 1,
+          "outcome": 4,
+          "avg": 1.5,
+          "coverage_pct": 100.0,
+          "point_distribution": {
+            "8": 1,
+            "6": 2,
+            "4": 1,
+            "0": 12
+          },
+          "outcome_pct": 25.0,
+          "point_efficiency_pct": 18.8
+        },
+        "Groq GPT-OSS 120B": {
+          "prediction_opportunities": 16,
+          "successful_predictions": 16,
+          "failed_predictions": 0,
+          "points": 38,
+          "exact": 0,
+          "outcome": 7,
+          "avg": 2.38,
+          "coverage_pct": 100.0,
+          "point_distribution": {
+            "8": 0,
+            "6": 5,
+            "4": 2,
+            "0": 9
+          },
+          "outcome_pct": 43.8,
+          "point_efficiency_pct": 29.7
+        }
+      },
+      "consensus": {
+        "evaluated_matches": 18,
+        "matches": 15,
+        "points": 20,
+        "exact": 0,
+        "outcome": 5,
+        "no_consensus": 3,
+        "score_split": 7,
+        "avg": 1.33,
+        "point_distribution": {
+          "8": 0,
+          "6": 0,
+          "4": 5,
+          "0": 10
+        },
+        "outcome_pct": 33.3,
+        "point_efficiency_pct": 16.7,
+        "coverage_pct": 83.3
+      }
+    },
+    "delivery": {
+      "weekly": "PENDING",
+      "season": "PENDING"
+    },
+    "prepared_run_key": "48582402139-1"
   }
 }
